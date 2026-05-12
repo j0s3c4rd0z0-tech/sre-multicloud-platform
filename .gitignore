@@ -1,38 +1,50 @@
+﻿# ============================================
 # Terraform
-*.tfstate
-*.tfstate.backup
+# ============================================
 .terraform/
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+*.tfvars
+*.tfplan
 crash.log
 
-# SSH keys
+# ============================================
+# SSH / Secrets / Sensitive files
+# ============================================
 id_rsa
 id_rsa.pub
-
-# Ansible
-*.retry
-inventory.ini
-
-# Logs
-*.log
-
-# Archivos sensibles
 *.pem
 *.key
+.env
+secrets/
 
-# Python cache
+# ============================================
+# Ansible
+# ============================================
+*.retry
+inventory.ini
+generated_inventory.ini
+
+# ============================================
+# Python
+# ============================================
 __pycache__/
 *.pyc
 
+# ============================================
 # Docker
+# ============================================
 *.tar.gz
 *.zip
 .dockerignore
 
-# Sistema
+# ============================================
+# Logs
+# ============================================
+*.log
+
+# ============================================
+# System files
+# ============================================
 .DS_Store
-.env
-
-# ... (contenido existente) ...
-
-# Archivos generados por Ansible/Terraform
-generated_inventory.ini
