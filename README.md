@@ -131,16 +131,6 @@ Confirmar escribiendo `destruir`.
 
 ---
 
-## 📞 Contacto y Comunidad
-
-- 💼 LinkedIn: [linkedin.com/in/jgaragorry](https://www.linkedin.com/in/jgaragorry)  
-- 🎥 YouTube: [youtube.com/@Softraincorp](https://www.youtube.com/@Softraincorp)  
-- 🎵 TikTok: [tiktok.com/@softtraincorp](https://www.tiktok.com/@softtraincorp)  
-- 📸 Instagram: [instagram.com/stclatam](https://www.instagram.com/stclatam/)  
-- 💬 Comunidad WhatsApp: [Unirse al grupo](https://chat.whatsapp.com/ENuRMnZ38fv1pk0mHlSixa)
-
----
-
-✍️ **Autor:** José Garagorry  
+## This project is a learning-based adaptation from original DevOps/MultiCloud architecture repositories.
 🔗 **Repo principal:** MultiCloud-DevOps-E2E-AWS-Azure-con-Terraform-y-Ansible  
-📜 **
+
